@@ -361,7 +361,7 @@ bakta \
 
 **Symptom:** Assembly breaks into many contigs at points corresponding to ribosomal RNA operons (typically 5-7 copies in bacteria, near-identical sequence) or insertion sequence (IS) elements.
 
-**Root Cause:** Short-read assemblers (de Bruijn graph based) cannot resolve repeats longer than the read length (or k-mer size); the graph becomes ambiguous at repeat junctions and the assembler is forced to break the contig rather than guess incorrectly.
+**Root Cause:** Short-read assemblers (de Bruijn graph-based) cannot resolve repeats longer than the read length (or k-mer size); the graph becomes ambiguous at repeat junctions, and the assembler is forced to break the contig rather than guess incorrectly.
 
 **Fix:** Use long-read or hybrid assembly (Flye/Unicycler) — long reads span the entire repeat region plus flanking unique sequence, resolving the ambiguity directly in the graph.
 </details>
