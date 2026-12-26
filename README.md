@@ -10,7 +10,7 @@ A modular, production-grade guide &amp; pipeline workflow for bacterial de novo 
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen)
 
-> Part of the **Bacterial Bioinformatics Reference Guide & Course** — a modular, production-grade curriculum for building genome-scale bacterial analysis pipelines from raw reads to biological insight.
+> Part of the **Bacterial Bioinformatic Reference Guide & Course** — a modular, production-grade curriculum for building genome-scale bacterial analysis pipelines from raw reads to biological insight.
 
 ---
 
